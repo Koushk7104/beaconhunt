@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beaconhunt"
+version = "1.0.0"
+description = "Find malware beacons in connection logs: programs that call the same server on a steady timer."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pilli Koushik Reddy" }]
+
+[project.scripts]
+beaconhunt = "beaconhunt:main"
+
+[project.urls]
+Homepage = "https://github.com/Koushk7104/beaconhunt"
+
+[tool.setuptools]
+py-modules = ["beaconhunt"]
